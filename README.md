@@ -12,4 +12,4 @@ I like understanding how a whole system fits together, from servers and networks
 **DevOps and security:** Docker, Git, GitHub Actions, GitLab CI, JWT authentication
 **Programming:** C#/.NET, Python, TypeScript, PHP/Symfony, SQL, React
 
-📫 [antoinebarthelemy.dev](https://antoinebarthelemy.dev) | [LinkedIn](https://www.linkedin.com/in/antoine-barth%C3%A9l%C3%A9my-501929297)
+📫 [antoinebarthelemy.dev](https://antoinebarthelemy.dev) | [LinkedIn](https://www.linkedin.com/in/antoinebarthelemy)
